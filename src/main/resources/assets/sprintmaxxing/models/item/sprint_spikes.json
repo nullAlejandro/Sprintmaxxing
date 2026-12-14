@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sprintmaxxing:item/sprint_spikes"
+  }
+}
