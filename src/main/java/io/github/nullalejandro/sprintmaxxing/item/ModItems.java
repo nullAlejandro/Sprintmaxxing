@@ -9,13 +9,14 @@ import net.minecraft.util.Identifier;
 
 public class ModItems {
 
-    private static Item registerItem(String name, Item item) {
+    public static Item registerItem(String name, Item item) {
         return Registry.register(
                 Registries.ITEM,
                 new Identifier(Sprintmaxxing.MOD_ID, name),
                 item
         );
     }
+
     public static final Item SPRINT_SPIKES = registerItem(
             "sprint_spikes",
             new SprintSpikesItem(ModArmorMaterials.SPRINT_SPIKES, new FabricItemSettings().maxCount(1))

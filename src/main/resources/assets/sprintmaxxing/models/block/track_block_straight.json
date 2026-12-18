@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "sprintmaxxing:block/track_block_straight",
+    "side": "sprintmaxxing:block/track_block_base",
+    "bottom": "sprintmaxxing:block/track_block_base"
+  }
+}

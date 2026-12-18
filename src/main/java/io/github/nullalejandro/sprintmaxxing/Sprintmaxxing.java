@@ -1,5 +1,6 @@
 package io.github.nullalejandro.sprintmaxxing;
 
+import io.github.nullalejandro.sprintmaxxing.block.ModBlocks;
 import io.github.nullalejandro.sprintmaxxing.item.ModItemGroup;
 import io.github.nullalejandro.sprintmaxxing.item.ModItems;
 import net.fabricmc.api.ModInitializer;
@@ -22,6 +23,7 @@ public class Sprintmaxxing implements ModInitializer {
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
+		ModBlocks.registerModBlocks();
 		ModItems.registerModItems();
 		ModItemGroup.registerModItemGroup();
 

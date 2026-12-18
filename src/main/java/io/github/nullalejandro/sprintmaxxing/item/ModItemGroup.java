@@ -1,6 +1,7 @@
 package io.github.nullalejandro.sprintmaxxing.item;
 
 import io.github.nullalejandro.sprintmaxxing.Sprintmaxxing;
+import io.github.nullalejandro.sprintmaxxing.block.ModBlocks;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -28,6 +29,7 @@ public class ModItemGroup {
                         .icon(() -> new ItemStack(ModItems.SPRINT_SPIKES))
                         .entries((displayContext, entries) -> {
                             entries.add(ModItems.SPRINT_SPIKES);
+                            entries.add(ModBlocks.TRACK_BLOCK_ITEM);
                         })
                         .build()
         );
